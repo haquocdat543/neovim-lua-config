@@ -15,6 +15,8 @@ vim.filetype.add({
 	pattern = {
 		-- TERRAFORM VAR
 		["%.tfvars"] = "terraform-vars",
+		["Makefile.%"] = "make",
+		["Dockerfile.%"] = "dockerfile",
 	},
 })
 
